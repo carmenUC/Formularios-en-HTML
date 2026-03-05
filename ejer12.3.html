@@ -4,7 +4,7 @@
 <head>
 
   <!-- Título para el navegador y los buscadores -->
-  <title>Tarea 12.1</title>
+  <title>Tarea 12.3</title>
 
   <!-- Descripción de la página para los buscadores -->
   <meta name="description" content="Página de tareas de formularios I y II">
@@ -37,33 +37,52 @@
   </header>
 
   <main>
-    <h1>Formulario sencillo</h1>
-    <form action="/registrar-cliente/" name="registro" method="get" autocomplete="off" enctype="multipart/form-data">
+    <h1>Rellena tu CV</h1>
+    <form action="" name="registro" method="get" autocomplete="off" enctype="multipart/form-data">
       <input type="hidden" name="company" value="ConquerBlocks">
-      <p>
-        Nombre 
-        <input type="text" name="nombre" placeholder="José" size="15" autocomplete="off">
-      </p>
-      <p>
-        Apellidos
-        <input type="text" name="apellidos" placeholder="Pérez López" size="25" autocomplete="off"><br />
-      </p>
-      <p>
-        País
-        <input type="text" name="pais" size="25" autocomplete="off"><br />
-      </p>
-      <p>
-        Edad
-        <input type="number" name="edad" min="0" max="100" step=".5">
-      </p>
+      
+      <div>
+        <fieldset>
+        <legend>Datos personales</legend>
 
-      <p>
-        <label for="bio">Biografía</label><br>
-        <textarea name="bio" id="bio" cols="60" rows="5"></textarea>
-      </p>
+        <p>
+          <label for=provincia>Provincia</label><br />
+          <select id="provincia" name="nombre">
+            <option value="">- selecciona -</option>
+            <option value="madrid">Madrid</option>
+            <option value="lugo">Lugo</option>
+            <option value="ourense">Ourense</option>
+            <option value="acoruna">A Coruña</option>
+            <option value="pontevedra">Pontevedra</option>
+            <option value="soria">Soria</option>
+            <option value="valladolid">Valladolid</option>
+            <option value="zamora">Zamora</option>
+            <option value="valencia">Valencia</option>
+            <option value="alicante">Alicante</option>
+          </select>
+        </p>
+        <p>
+          <label for="nac">Fecha de nacimiento</label><br />
+          <input id="nac" type="date" name="nac"><br />
+        </p>
+        <p>
+          <label for="interes">Tema de interés</label><br />
+          <select id="interes" name="dni" multiple size="5">
+            <option value="admin">Administración de base de datos</option>
+            <option value="analisis">Análisis y programacion</option>
+            <option value="arq">Arquitectura</option>
+            <option value="calidad">Calidad</option>
+            <option value="erp">ERP, CRM, Business Intelligene</option>
+            <option value="quim">Química</option>
+            <option value="ter">Terapia ocupacional</option>
+            <option value="aux">Auxiliar de enfermería</option>
+            <option value="ing">Ingenieria forestal</option>
 
-      <button>Enviar</button>
-      <input type="reset" value="Borrar el formulario">
+          </p>
+        </fieldset>
+      </div>
+      <div>
+        <fieldset>
     </form>
 
   </main>
