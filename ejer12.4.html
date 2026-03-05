@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+
+  <!-- Título para el navegador y los buscadores -->
+  <title>Tarea 12.4</title>
+
+  <!-- Descripción de la página para los buscadores -->
+  <meta name="description" content="Página de tareas de formularios I y II">
+
+  <!-- Palabras clave para los buscadores -->
+  <meta name="keywords" content="p, h1, h2, h3, h4, h5">
+
+  <!-- Autor de la página -->
+  <meta name="author" content="CarmenUC">
+
+  <!-- Favicon de la página -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+  <!-- Codificación-->
+  <meta charset="UTF-8">
+
+  <!-- Para que la web sea responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Para algunos navegadores móviles -->
+  <meta name="theme-color" content="#1e7bbf">
+
+</head>
+
+<body>
+  <header>
+    <h1>Tarea 12.4</h1>
+    <p><a href="index.html"> 👈 Volver atrás</a></p>
+    <hr />
+  </header>
+
+  <main>
+    <h1>Información sobre el producto</h1>
+    <form action="/registrar-cliente/" name="registro" method="get" autocomplete="off" enctype="multipart/form-data">
+      <input type="hidden" name="company" value="ConquerBlocks">
+      
+      <div>
+        <fieldset>
+          <legend>Datos básicos</legend>
+          <p>
+            <label for="name">Nombre</label><br/>
+            <input type="text" name="nombre" id="name" size="40">
+          </p>
+          <p>
+            <label for="desc">Descripción</label><br/>
+            <textarea name="bio" id="bio" cols="70" rows="8" maxlength="500"></textarea>          </p>
+          </p>
+          <p>
+            <label for="foto">Foto</label>
+            <input type="text" name="ruta" id="foto">
+            <input type="file" name="foto" id="foto" size="15" value="Elegir...">
+          </p>
+        </fieldset>
+      </div>
+      <div>
+        <fieldset>
+          <legend>Datos económicos</legend>
+          <p>
+            <label for="precio">Precio</label>
+            <input type="text" name="precio" id="precio" size="5">
+            &euro;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Impuestos 
+            <label for="tax">Impuestos</label>
+            <select name="impuestos" id="tax">
+              <option value="4">4&#37;</option>
+              <option value="7">7&#37;</option>
+              <option value="16">16&#37;</option>
+              <option value="25">25&#37;</option><br/>
+            </select>
+            </p>
+            <p>
+              Promoción<br/>
+              
+              <input type="radio" name="prom" id="none" value="none">
+              <label for="none">Ninguno</label><br/>
+              <input type="radio" name="prom" id="free" value="gratuito">
+              <label for="free">Transporte gratuito</label><br/>
+              <input type="radio" name="prom" id="sale" value="descuento">
+              <label for="sale">Descuento 5&#37</label><br/>
+            </p>
+        </fieldset>
+      </div>
+      <p>
+       
+    </form>
+
+  </main>
+
+  <hr>
+  <footer>
+   CarmenUC - Full-Stack Developer
+  </footer>
+</body>
+
+</html>
