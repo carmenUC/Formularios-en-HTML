@@ -4,16 +4,16 @@
 <head>
 
   <!-- Título para el navegador y los buscadores -->
-  <title>Clase 10 - Texto en HTML</title>
+  <title>Tarea 12.1</title>
 
   <!-- Descripción de la página para los buscadores -->
-  <meta name="description" content="Página de ejemplos vistos en la clase 5: Texto en HTML">
+  <meta name="description" content="Página de tareas de formularios I y II">
 
   <!-- Palabras clave para los buscadores -->
   <meta name="keywords" content="p, h1, h2, h3, h4, h5">
 
   <!-- Autor de la página -->
-  <meta name="author" content="@bienvenidosaez">
+  <meta name="author" content="CarmenUC">
 
   <!-- Favicon de la página -->
   <link rel="icon" href="favicon.ico" type="image/x-icon">
@@ -31,46 +31,77 @@
 
 <body>
   <header>
-    <h1>Ejemplos vistos en la Clase 11</h1>
+    <h1>Tarea 12.1 - Crea una web con formulario</h1>
     <p><a href="index.html">👈 Volver atrás</a></p>
     <hr />
   </header>
 
   <main>
-    <h1>Formulario sencillo</h1>
-    <form action="/registrar-cliente/" name="registro" method="get" autocomplete="off" enctype="multipart/form-data">
+    <section>
+    <h1>Formulario de registro - Mi Web</h1>
+    <form action="" name="registro" method="get" autocomplete="off" enctype="multipart/form-data">
       <input type="hidden" name="company" value="ConquerBlocks">
       <p>
-        Nombre 
-        <input type="text" name="nombre" placeholder="José" size="15" autocomplete="off">
+    </section>
+    <section>
+        <label for="name">Nombre</label><br />
+        <input id="name" type="text" name="nombre" maxlength="50" autocomplete="off">
       </p>
       <p>
-        Apellidos
-        <input type="text" name="apellidos" placeholder="Pérez López" size="25" autocomplete="off"><br />
+        <label for="lastname">Apellidos</label><br />
+        <input id="lastname"type="text" name="apellidos" maxlenght="50" autocomplete="off"><br />
       </p>
+      Sexo
+      <div>
+        <p>            
+          <label for="mujer">Mujer</label><br />
+          <input id="mujer" type="radio" name="sexo" value="mujer" autocomplete="off"><br />
+          <label for="hombre">Hombre</label><br />
+          <input id="hombre" type="radio" name="sexo" value="hombre" autocomplete="off"><br />
+        </p>
+      </div>
+      <div>
       <p>
-        País
-        <input type="text" name="pais" size="25" autocomplete="off"><br />
+        <label for="email">E-mail</label><br />
+        <input id="email" type="email" name="email">
       </p>
-      <p>
-        Edad
-        <input type="number" name="edad" min="0" max="100" step=".5">
-      </p>
-
-      <p>
-        <label for="bio">Biografía</label><br>
-        <textarea name="bio" id="bio" cols="60" rows="5"></textarea>
-      </p>
-
-      <button>Enviar</button>
-      <input type="reset" value="Borrar el formulario">
+      </div>
+      <div>
+        <p>
+          <label for="info">Deseo recibir información sobren ovedades y ofertas.</label>
+          <input id="info" type="checkbox" name="info" checked >
+        </p>
+        <p>
+          <label for="condiciones">Declaro haber leido y aceptar las condiciones generales del programa y la normativa sobre protección de datos.</label>
+          <input id="condiciones" type="checkbox" name="condiciones">
+        </p>
+      </div>
+      <div>
+        <input type="button" value="Enviar datos">
+      </div>
+      <div>
+        <p>
+          <label for="city">Poblacion</label>
+          <select id="city" name="poblacion">
+            <option value="---">---</option>
+            <option value="alicante">Alicante</option>
+            <option value="madrid">Madrid</option>
+            <option value="sevilla">Sevilla</option>
+            <option value="valencia">Valencia</option>
+          </select>
+        </p>
+        <p>
+          <label for="desc">Descripción</label><br>
+          <textarea name="desc" id="desc" cols="120" rows="10"></textarea>
+        </p>
+      </div>
     </form>
-
+    </section>
   </main>
 
   <hr>
   <footer>
-    © ConquerBlocks 2023 - Todos los derechos reservados
+   CarmenUC - Full-Stack Developer
   </footer>
 </body>
 
